@@ -1,26 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="project.css">
     <title>Document</title>
-    <script src="project.js"></script>
 </head>
-<body>
-        <div class="counter">
-            <p style="font-size:25px"> counter sederhana</p>
-            <p id="count" style="font-size: 40px; ">0</p>
 
+<body>
+    <div class="counter">
+        <p style="font-size:25px"> counter sederhana</p>
+
+        <div class="counter-tasbih">
+            <p id="count" style="font-size: 40px;">0</p>
             <div class="btn-counter">
-                <div class="katanya"></div>
+                <div id="tasbihnya">o</div>
                 <div class="katanya">mulai zikir</div>
                 <button id="btnCounter" onclick="decreaseCount()">-</button>
-                <button onclick="resetCount()">
+                <button id="btnCounter"  onclick="resetCount()">
                     <img src="media/icons8-reset-50.png" style="width: 16px;
                     height: 16px;">
                 </button>
                 <button id="btnCounter" onclick="increaseCount()">+</button>
             </div>
         </div>
+    </div>
+    <script src="project.js"></script>
 </body>
+
 </html>

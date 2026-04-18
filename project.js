@@ -2,6 +2,7 @@ const input = document.getElementById("inputAing")
 let count = 0
 let katanya = document.querySelector(".katanya")
 let clock = document.querySelector('.jam-digital')
+let tasbihnya = document.getElementById("tasbihnya")
 
 input.addEventListener("keydown", function (event) {
     if (event.key === "Enter") {
@@ -19,15 +20,19 @@ input.addEventListener("keydown", function (event) {
 
 function updateCount() {
     if (count > 0) {
-        katanya.textContent = "Subhanallah"
+        tasbihnya.textContent = "Subhanallah"
     }
 
     if (count > 33 && count <= 66) {
-        katanya.textContent = "Alhamdulillah"
+        tasbihnya.textContent = "Alhamdulillah"
+    }
+
+    if (count > 33 && count <= 34) {
+        alert("tasbih telah mencapai alhamdulillah")
     }
 
     if (count > 66 && count <= 99) {
-        katanya.textContent = "Allahuakbar"
+        tasbihnya.textContent = "Allahuakbar"
     }
 
     if (count > 99) {
