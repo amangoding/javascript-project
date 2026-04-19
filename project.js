@@ -28,11 +28,15 @@ function updateCount() {
     }
 
     if (count > 33 && count <= 34) {
-        alert("tasbih telah mencapai alhamdulillah")
+        alert("tasbih telah mencapai Alhamdulillah")
     }
 
     if (count > 66 && count <= 99) {
         tasbihnya.textContent = "Allahuakbar"
+    }
+
+    if (count > 66 && count <= 67) {
+        alert("tasbih telah mencapai Allahuakbar")
     }
 
     if (count > 99) {

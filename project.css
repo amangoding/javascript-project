@@ -98,6 +98,10 @@ button {
     background-color:rgb(43, 255, 53);
     width: 190px;
     height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
 }
 
 .jam-digital {
